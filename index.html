@@ -7,7 +7,7 @@
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,500&family=Inter:wght@500&display=swap" rel="stylesheet">
 
   <!-- https://github.com/macbre/faroese-resources/blob/master/data/villages.json -->
-   <meta name=”geo.position” content="62.1597, -6.7839">
+   <meta name=”geo.position” content="62.2131, -6.9997">
 
   <style>
 	html, body { margin: 0; padding: 0 }
@@ -30,7 +30,7 @@
 	    height: 100%;
 		_background-image: url(alfrod.jpg);
 		background-image: url(
-        	https://www.flickr.com/photo_download.gne?id=52156278818&secret=6aae666e75&size=o&source=photoPageEngagement
+        	https://www.flickr.com/photo_download.gne?id=55445414320&secret=79f2a66ae7&size=o&source=photoPageEngagement
 		);
 		background-size: cover;
 		/*background-position: 0 10%;*/
@@ -48,15 +48,15 @@
 		_filter: brightness(1.2) contrast(1.1) saturate(1.2) sepia(0.1);
 		_filter: hue-rotate(0deg) saturate(1.1) contrast(1.25) brightness(1.2);
 
-		filter: brightness(1.1) contrast(1.25) hue-rotate(-5deg);
+		filter: brightness(1) contrast(1.1) hue-rotate(-5deg);
 
 		opacity: .95;
 		background-color: #333;
 
 		/* sizes / default with is 1067px  */
-		width: 1400px;
+		width: 1700px;
 		/*_background-size: inherit;*/
-		background-position: -320px -270px;
+		background-position: -60px -150px;
 	}
 
 	dl {
@@ -186,7 +186,7 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 	body.instagram #logo {
 		 /*filter: invert(1) opacity(0.6);*/
 		filter: invert(1) opacity(0.4);
-		/*filter: invert(0) opacity(0.2);*/
+		/*filter: invert(0) opacity(0.4);*/
 		/* background-blend-mode: lighten; */
 		width: 450px;
 		position: absolute;
@@ -211,7 +211,7 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 		/*height: 1400px;*/
 		/* height: 1080px; */
 		/* height: 2300px; background-position: -350px -320px; */
-		height: 1550px; background-position: 75% -450px;
+		height: 1450px; background-position: 45% -90px;
 		/* height: 1080px;background-position: -200px 0px;*/
 
 		/*filter: contrast(.95) hue-rotate(8deg);*/
@@ -267,7 +267,7 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 
 	/* the Faroese word */
 	body.instagram article dt em {
-		font-size: 150px;
+		font-size: 130px;
 		background-color: rgba(114, 149, 190, .85);
 		padding: 5px 35px;
 		display: inline-block;
@@ -288,7 +288,7 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 
 	/* the translations / meaning */
 	body.instagram article dd[lang="pl"] {
-		font-size: 90px;
+		font-size: 70px;
 		background-color: rgba(114, 149, 190, .75);
 		padding: 5px 35px;
 		display: inline-block !important;
@@ -382,7 +382,7 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 <img id="logo" src="logo.png" />
 <dl>
 <dt>
-<em>Skála</em>
+<em>Norðskáli</em>
 <!--
 	k	kallkyn; masculine
 	kv	kvennkyn; feminine
@@ -391,14 +391,14 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 -->
 <span class="kind">k</span>
 <span class="ipa"><!-- https://en.wikipedia.org/wiki/Faroese_language -->
-skɔala
+noːɹˌskɔaːlɪ
 </span>
 </dt>
 <dd lang="en">
-House, hut, shelter
+North Dwelling
 </dd>
 <dd lang="pl">
-Dom, chatka
+Północne Siedlisko
 </dd>
 </dl>
 <div id="map">
@@ -418,8 +418,8 @@ Map tiles by <a href="http://stamen.com">Stamen Design</a><!--, under <a href="h
   // rotate the tiles for instagram
   function rotateTheTiles() {
   	const code = word.charCodeAt(0) + word.charCodeAt(1) + word.charCodeAt(2);
-	// const rotation = 8 - (code % 16);
-	const rotation = 10;
+	const rotation = 8 - (code % 16);
+	// const rotation = 10;
 
 	try {
 		document.querySelector('body.instagram article dt').style.transform = `rotate(${rotation}deg)`;
