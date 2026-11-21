@@ -7,7 +7,7 @@
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,500&family=Inter:wght@500&display=swap" rel="stylesheet">
 
   <!-- https://github.com/macbre/faroese-resources/blob/master/data/villages.json -->
-   <meta name=”geo.position” content="62.2131, -6.9997">
+   <meta name=”geo.position” content="62.2372, -7.0536">
 
   <style>
 	html, body { margin: 0; padding: 0 }
@@ -30,7 +30,7 @@
 	    height: 100%;
 		_background-image: url(alfrod.jpg);
 		background-image: url(
-        	https://www.flickr.com/photo_download.gne?id=55445414320&secret=79f2a66ae7&size=o&source=photoPageEngagement
+        	https://www.flickr.com/photo_download.gne?id=55661422359&secret=3e38b204e1&size=o&source=photoPageEngagement
 		);
 		background-size: cover;
 		/*background-position: 0 10%;*/
@@ -48,15 +48,15 @@
 		_filter: brightness(1.2) contrast(1.1) saturate(1.2) sepia(0.1);
 		_filter: hue-rotate(0deg) saturate(1.1) contrast(1.25) brightness(1.2);
 
-		filter: brightness(1) contrast(1.1) hue-rotate(-5deg);
+		filter: brightness(1) contrast(1.1) hue-rotate(5deg);
 
 		opacity: .95;
 		background-color: #333;
 
 		/* sizes / default with is 1067px  */
-		width: 1700px;
+		width: 1300px;
 		/*_background-size: inherit;*/
-		background-position: -60px -150px;
+		background-position: -220px 50%;
 	}
 
 	dl {
@@ -67,7 +67,7 @@
 		bottom: 0;
 		left: 0;
 		width: 967px;
-		_background: linear-gradient(180deg, rgba(50,50,50,0) 0%, rgba(50,50,50,0.1) 25%, rgba(50,50,50,.25) 100%);
+		background: linear-gradient(180deg, rgba(50,50,50,0) 0%, rgba(50,50,50,0.1) 25%, rgba(50,50,50,.25) 100%);
 		text-shadow: 0 0 10px black;
 		opacity: .85;
 		color: #fff;
@@ -211,8 +211,8 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 		/*height: 1400px;*/
 		/* height: 1080px; */
 		/* height: 2300px; background-position: -350px -320px; */
-		height: 1450px; background-position: 45% -90px;
-		/* height: 1080px;background-position: -200px 0px;*/
+		/*height: 1450px; background-position: 45% -90px;*/
+		 height: 1180px;background-position: -250px -50px;
 
 		/*filter: contrast(.95) hue-rotate(8deg);*/
 		/* filter: contrast(1.05) brightness(1.15); */
@@ -382,7 +382,7 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 <img id="logo" src="logo.png" />
 <dl>
 <dt>
-<em>Norðskáli</em>
+<em>Langasandur</em>
 <!--
 	k	kallkyn; masculine
 	kv	kvennkyn; feminine
@@ -391,14 +391,14 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 -->
 <span class="kind">k</span>
 <span class="ipa"><!-- https://en.wikipedia.org/wiki/Faroese_language -->
-noːɹˌskɔaːlɪ
+lɛŋkˌɛaːsandʊɹ
 </span>
 </dt>
 <dd lang="en">
-North Dwelling
+Long Beach
 </dd>
 <dd lang="pl">
-Północne Siedlisko
+Długa Plaża
 </dd>
 </dl>
 <div id="map">
@@ -418,8 +418,8 @@ Map tiles by <a href="http://stamen.com">Stamen Design</a><!--, under <a href="h
   // rotate the tiles for instagram
   function rotateTheTiles() {
   	const code = word.charCodeAt(0) + word.charCodeAt(1) + word.charCodeAt(2);
-	const rotation = 8 - (code % 16);
-	// const rotation = 10;
+	// const rotation = 8 - (code % 16);
+	const rotation = 10;
 
 	try {
 		document.querySelector('body.instagram article dt').style.transform = `rotate(${rotation}deg)`;
