@@ -7,7 +7,7 @@
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,500&family=Inter:wght@500&display=swap" rel="stylesheet">
 
   <!-- https://github.com/macbre/faroese-resources/blob/master/data/villages.json -->
-   <meta name=”geo.position” content="61.526389 -6.876944">
+   <meta name=”geo.position” content="62.2900, -7.1472">
 
   <style>
 	html, body { margin: 0; padding: 0 }
@@ -30,7 +30,7 @@
 	    height: 100%;
 		_background-image: url(alfrod.jpg);
 		background-image: url(
-        	https://farerskiekadry.pl/wp-content/uploads/2023/04/IMG_5959-scaled.jpg
+        	https://farerskiekadry.pl/wp-content/uploads/2025/12/IMG_5265.jpg
 		);
 		background-size: cover;
 		/*background-position: 0 10%;*/
@@ -48,15 +48,15 @@
 		_filter: brightness(1.2) contrast(1.1) saturate(1.2) sepia(0.1);
 		_filter: hue-rotate(0deg) saturate(1.1) contrast(1.25) brightness(1.2);
 
-		filter: brightness(1) contrast(1.1) hue-rotate(5deg);
+		_filter: brightness(1) contrast(1.1) hue-rotate(5deg);
 
 		opacity: .95;
 		background-color: #333;
 
 		/* sizes / default with is 1067px  */
-		width: 1300px;
+		width: 1350px;
 		/*_background-size: inherit;*/
-		background-position: -220px 50%;
+		background-position: -250px 80%;
 	}
 
 	dl {
@@ -199,7 +199,7 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 	}
 
 	body.instagram #overlay {
-		opacity: 0.95;
+		opacity: 0.98;
 		/** width: 2250px; /**/
 
 		/*height: 1300px;*/
@@ -207,7 +207,7 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 
 		/** ------- default height: 1080px ------- */
 		/* height: 1200px; */
-		background-position: 50% -175px; /** <-------------- **/
+		background-position: 90% -280px; /** <-------------- **/
 		height: 1400px;
 		/* height: 1080px; */
 		/* height: 2300px; background-position: -350px -320px; */
@@ -382,23 +382,23 @@ At a standard width of 1080 pixels, Instagram keeps your photo its original size
 <img id="logo" src="logo.png" />
 <dl>
 <dt>
-<em>Fámjin</em>
+<em>Tjørnuvík</em>
 <!--
 	k	kallkyn; masculine
 	kv	kvennkyn; feminine
 	h	hvørkikyn; neuter
 	flt fleirtal; plural
 -->
-<span class="kind">?</span>
+<span class="kind">kv</span>
 <span class="ipa"><!-- https://en.wikipedia.org/wiki/Faroese_language -->
-fɔmjɪn
+tʃʰœdnʊvʊik
 </span>
 </dt>
 <dd lang="en">
-from French <i>Femme mien</i>
+Pond Bay
 </dd>
 <dd lang="pl">
-spienione
+Zatoka Ze Stawem
 </dd>
 </dl>
 <div id="map">
@@ -418,8 +418,8 @@ Map tiles by <a href="http://stamen.com">Stamen Design</a><!--, under <a href="h
   // rotate the tiles for instagram
   function rotateTheTiles() {
   	const code = word.charCodeAt(0) + word.charCodeAt(1) + word.charCodeAt(2);
-	// const rotation = 8 - (code % 16);
-	const rotation = 10;
+	const rotation = 8 - (code % 16);
+	// const rotation = 10;
 
 	try {
 		document.querySelector('body.instagram article dt').style.transform = `rotate(${rotation}deg)`;
